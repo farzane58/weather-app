@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Weather App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Weather App</h1>
+
+    <div class="controls">
+      <select id="city-select">
+        <option value="">Select a city</option>
+        <option value="New York">New York</option>
+        <option value="London">London</option>
+        <option value="Tokyo">Tokyo</option>
+        <option value="Paris">Paris</option>
+        <option value="Sydney">Sydney</option>
+      </select>
+
+      <button id="get-weather-btn">Get Weather</button>
+    </div>
+
+    <div class="weather-card" id="weather-card">
+      <h2 id="location"></h2>
+      <img id="weather-icon" />
+      <p id="weather-main"></p>
+      <p>Temperature: <span id="main-temperature"></span></p>
+      <p>Feels like: <span id="feels-like"></span></p>
+      <p>Humidity: <span id="humidity"></span></p>
+      <p>Wind: <span id="wind"></span></p>
+      <p>Wind Gust: <span id="wind-gust"></span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
